@@ -1,5 +1,7 @@
 # Welcome to COMOB
 
+NOTE (2025/12/11) THAT WE ARE UNLIKELY TO PURSUE FUTURE COMOB PROJECTS.
+
 The project for collaborative modelling of the brain grew out of the [2022 Cosyne tutorial](https://neural-reckoning.github.io/cosyne-tutorial-2022/). The aim is to work together, openly on a large scale computational brain modelling project.
 
 Our first project (of hopefully many) is to use surrogate gradient descent methods to train spiking neural network models of sound localization. You can check out the project [here](https://github.com/comob-project/snn-sound-localization).
